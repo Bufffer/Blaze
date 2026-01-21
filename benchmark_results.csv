@@ -1,0 +1,11 @@
+name,count,min_ns,mean_ns,max_ns,p50_ns,p90_ns,p99_ns,p999_ns,p9999_ns,throughput_ops
+SPSC Push+Pop (single thread),100000,0,14.56,7900,0,100,100,100,100,68662455
+SPSC Push only (batch then drain),100000,0,14.56,11000,0,100,100,100,200,68681319
+SPSC Pop only (pre-filled),100000,0,14.28,6400,0,100,100,100,100,70037820
+SPSC Multi-thread (producer latency),10000,0,14.47,900,0,100,100,100,900,69108500
+MPMC Push+Pop (single thread),10000,0,23.87,1100,0,100,100,100,1100,41893590
+FixedPool Alloc+Dealloc,100000,0,38.87,9100,0,100,100,100,900,25724134
+FixedPool Alloc only (batch),409400,0,29.52,40200,0,100,100,300,1400,33880632
+Arena Sequential Alloc,100000,0,13.93,200,0,100,100,100,100,71782356
+Arena Batch Alloc + Reset,100000,0,14.60,11000,0,100,100,100,100,68474391
+now_ns() call overhead,100000,0,28.34,3600,0,100,100,100,100,35285815
